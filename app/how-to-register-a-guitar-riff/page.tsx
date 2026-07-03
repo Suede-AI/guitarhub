@@ -598,6 +598,63 @@ export default function HowToRegisterGuitarRiffPage() {
           </p>
         </div>
 
+          <div style={{ display: "grid", gap: "var(--space-4)" }}>
+            <p
+              style={{
+                fontFamily: "var(--font-mono)",
+                fontSize: "var(--text-xs)",
+                letterSpacing: "0.14em",
+                textTransform: "uppercase",
+                color: "var(--color-text-dim)",
+                margin: 0,
+              }}
+            >
+              More reads
+            </p>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "var(--space-3)" }}>
+              <li>
+                <Link className="link" href="/rights-metadata-dark-matter" style={{ fontSize: "var(--text-sm)", textDecoration: "none" }}>
+                  Rights Metadata Is the Dark Matter of the Creative Economy
+                </Link>
+              </li>
+              <li>
+                <Link className="link" href="/fender-stratocaster-lawsuit" style={{ fontSize: "var(--text-sm)", textDecoration: "none" }}>
+                  The Fender Stratocaster Lawsuit, Explained
+                </Link>
+              </li>
+              <li>
+                <Link className="link" href="/who-owns-the-output-stage" style={{ fontSize: "var(--text-sm)", textDecoration: "none" }}>
+                  Who Owns the Output Stage
+                </Link>
+              </li>
+            </ul>
+            <div style={{ marginTop: "var(--space-4)", paddingTop: "var(--space-4)", borderTop: "1px solid var(--color-rule-muted)" }}>
+              <p style={{ fontSize: "var(--text-sm)", color: "var(--color-text-muted)", marginBottom: "var(--space-3)" }}>
+                Talk gear with players who post their actual rigs.
+              </p>
+              <a
+                href={COMMUNITY_URL}
+                target="_blank"
+                rel="noopener"
+                style={{
+                  display: "inline-block",
+                  background: "var(--color-registry-cyan)",
+                  color: "#000",
+                  padding: "0.6rem 1rem",
+                  borderRadius: "2px",
+                  fontFamily: "var(--font-mono)",
+                  fontSize: "0.75rem",
+                  letterSpacing: "0.12em",
+                  textTransform: "uppercase",
+                  fontWeight: 700,
+                  textDecoration: "none",
+                }}
+              >
+                Join Suede Social &rarr;
+              </a>
+            </div>
+          </div>
+
         <p style={{ marginTop: "var(--space-8)" }}>
           <Link className="link" href="/reads" style={{ fontFamily: "var(--font-mono)", fontSize: "var(--text-xs)", letterSpacing: "0.12em", textTransform: "uppercase" }}>
             &larr; More reads
