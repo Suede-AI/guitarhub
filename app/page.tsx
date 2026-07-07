@@ -353,7 +353,7 @@ export default function HomePage() {
                 creation, programmable IP, on-chain royalty routing, and
                 agent-accessible licensing on Base blockchain. Patent pending
                 USPTO&nbsp;63/947,120. Also by Jason:{" "}
-                <a href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener" className="link">The Guitar Without a Number</a>,{" "}
+                <a href="https://www.amazon.com/author/johnnysuede" target="_blank" rel="noopener" className="link">The Guitar Without a Number</a>,{" "}
                 <a href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener" className="link">The Human Authenticity Layer</a>,{" "}
                 <a href="https://www.amazon.com/dp/B0GMB2VLXQ" target="_blank" rel="noopener" className="link">Proof as Infrastructure</a>, and{" "}
                 <a href="https://www.amazon.com/dp/B0GRG8LGQQ" target="_blank" rel="noopener" className="link">Stake Your Claim</a> — all on Amazon.
