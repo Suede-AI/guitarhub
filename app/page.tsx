@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 const COMMUNITY_URL = "https://suede.social";
 const TOOLS_URL = "https://guitarchords.info";
-const APP_URL = "https://apps.apple.com/us/app/suede-studio-guitar/id6767552764";
+const APP_URL = "https://apps.apple.com/us/app/suede-guitar-tuner-studio/id6767552764";
 const FOUNDER_URL = "https://suedeai.ai/founder";
 const BOOK_URL = "https://guitar.solutions";
 
@@ -48,7 +48,7 @@ const SPOKES = [
   {
     code: "04",
     title: "Practice App",
-    sub: "Suede Studio Guitar · iOS",
+    sub: "Suede Guitar Tuner & Studio · iOS",
     body: "Tuner, timing practice, chord tools, a rig workbench, and session capture. The studio in your pocket.",
     href: APP_URL,
     external: true,
