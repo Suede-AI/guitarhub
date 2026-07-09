@@ -1,0 +1,9 @@
+export const FOUNDER_URL = "https://suedeai.ai/founder";
+export const SUEDE_URL = "https://suedeai.ai";
+export const COMMUNITY_URL = "https://suede.social";
+export const TOOLS_URL = "https://guitarchords.info";
+export const SIGNAL_CHAIN_URL = "https://guitar.solutions";
+export const GUITAR_WITHOUT_A_NUMBER_URL = "https://www.amazon.com/author/johnnysuede";
+export const HUMAN_AUTHENTICITY_LAYER_URL = "https://www.amazon.com/dp/B0GD5FX6N6";
+export const STAKE_YOUR_CLAIM_URL = "https://www.amazon.com/dp/B0GRG8LGQQ";
+export const PROOF_AS_INFRASTRUCTURE_URL = "https://www.amazon.com/dp/B0GMB2VLXQ";

@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-
-const FOUNDER_URL = "https://suedeai.ai/founder";
-const SUEDE_URL = "https://suedeai.ai";
-const COMMUNITY_URL = "https://suede.social";
-const SIGNAL_CHAIN_URL = "https://guitar.solutions";
-const GUITAR_WITHOUT_A_NUMBER_URL = "https://www.amazon.com/dp/B0GD5FX6N6";
-const HUMAN_AUTHENTICITY_LAYER_URL = "https://www.amazon.com/dp/B0GMBBWHMQ";
-const PROOF_AS_INFRASTRUCTURE_URL = "https://www.amazon.com/dp/B0GMB2VLXQ";
-const STAKE_YOUR_CLAIM_URL = "https://www.amazon.com/dp/B0GRG8LGQQ";
+import {
+  FOUNDER_URL,
+  SUEDE_URL,
+  COMMUNITY_URL,
+  SIGNAL_CHAIN_URL,
+  GUITAR_WITHOUT_A_NUMBER_URL,
+  HUMAN_AUTHENTICITY_LAYER_URL,
+  PROOF_AS_INFRASTRUCTURE_URL,
+  STAKE_YOUR_CLAIM_URL,
+} from "../lib/site";
 
 const TITLE = "AI Training and Your Music: What Every Guitarist Needs to Know";
 const DESCRIPTION =
@@ -337,7 +338,7 @@ export default function AiTrainingAndYourMusicPage() {
             </p>
             <p style={{ color: "var(--color-text-muted)", fontSize: "var(--text-sm)", lineHeight: 1.6, margin: 0 }}>
               <strong style={{ color: "var(--color-text)" }}>Jason Colapietro</strong> (Johnny Suede) is the
-              founder and CEO of Suede Labs AI and a published author. He built the creator-ownership layer
+              founder and CEO of Suede Labs AI and a four-time published author. He built the creator-ownership layer
               for the AI media era: proof of creation, programmable IP, on-chain royalty routing, and
               agent-accessible licensing on Base blockchain. Patent pending USPTO&nbsp;63/947,120.
             </p>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { COMMUNITY_URL } from "../lib/site";
 
 const WEBPAGE_JSON_LD = {
   "@context": "https://schema.org",
@@ -15,8 +16,6 @@ export const metadata: Metadata = {
     "Real rigs from real players: guitars, amps, pedals, and the signal chains behind the tone. Browse on GuitarHub, share yours on Suede Social.",
   alternates: { canonical: "https://guitarhub.org/rigs" },
 };
-
-const COMMUNITY_URL = "https://suede.social";
 
 export default function RigsPage() {
   return (
@@ -121,13 +120,13 @@ export default function RigsPage() {
           About the author
         </p>
         <p style={{ color: "var(--color-text-muted)", fontSize: "var(--text-sm)", lineHeight: 1.65, maxWidth: "64ch", margin: "0 0 var(--space-4)" }}>
-          <strong style={{ color: "var(--color-text)" }}>Jason Colapietro</strong> (Johnny Suede) is the founder and CEO of Suede Labs AI and a published author. He built the creator-ownership layer for the AI media era: proof of creation, programmable IP, on-chain royalty routing, and agent-accessible licensing. Patent pending USPTO&nbsp;63/947,120.
+          <strong style={{ color: "var(--color-text)" }}>Jason Colapietro</strong> (Johnny Suede) is the founder and CEO of Suede Labs AI and a four-time published author. He built the creator-ownership layer for the AI media era: proof of creation, programmable IP, on-chain royalty routing, and agent-accessible licensing. Patent pending USPTO&nbsp;63/947,120.
         </p>
         <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "var(--space-2)", fontSize: "var(--text-sm)", color: "var(--color-text-muted)" }}>
           <li><a className="link" href="https://guitar.solutions" target="_blank" rel="noopener" style={{ textDecoration: "none" }}>The Signal Chain</a> &mdash; The complete history of electric guitar tone. Free at guitar.solutions.</li>
           <li><a className="link" href="https://www.amazon.com/dp/B0GRG8LGQQ" target="_blank" rel="noopener" style={{ textDecoration: "none" }}>Stake Your Claim</a> &mdash; AI ownership, authorship, provenance, and creator rights. Kindle.</li>
           <li><a className="link" href="https://www.amazon.com/dp/B0GMB2VLXQ" target="_blank" rel="noopener" style={{ textDecoration: "none" }}>Proof as Infrastructure</a> &mdash; Building systems where proof is baked in, not bolted on. Kindle.</li>
-          <li><a className="link" href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener" style={{ textDecoration: "none" }}>The Guitar Without a Number</a> &mdash; Kindle. &middot; <a className="link" href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener" style={{ textDecoration: "none" }}>The Human Authenticity Layer</a> &mdash; Kindle.</li>
+          <li><a className="link" href="https://www.amazon.com/author/johnnysuede" target="_blank" rel="noopener" style={{ textDecoration: "none" }}>The Guitar Without a Number</a> &mdash; Kindle. &middot; <a className="link" href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener" style={{ textDecoration: "none" }}>The Human Authenticity Layer</a> &mdash; Kindle.</li>
         </ul>
       </div>
 

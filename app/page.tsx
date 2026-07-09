@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { COMMUNITY_URL, TOOLS_URL, FOUNDER_URL, SIGNAL_CHAIN_URL as BOOK_URL } from "./lib/site";
 
 export const metadata: Metadata = {
   title: "GuitarHub — Real Rigs, Real Gear, Real Talk",
@@ -8,11 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://guitarhub.org" },
 };
 
-const COMMUNITY_URL = "https://suede.social";
-const TOOLS_URL = "https://guitarchords.info";
-const APP_URL = "https://apps.apple.com/us/app/suede-studio-guitar/id6767552764";
-const FOUNDER_URL = "https://suedeai.ai/founder";
-const BOOK_URL = "https://guitar.solutions";
+const APP_URL = "https://apps.apple.com/us/app/suede-guitar-tuner-studio/id6767552764";
 
 const SPOKES = [
   {
@@ -48,7 +45,7 @@ const SPOKES = [
   {
     code: "04",
     title: "Practice App",
-    sub: "Suede Studio Guitar · iOS",
+    sub: "Suede Guitar Tuner & Studio · iOS",
     body: "Tuner, timing practice, chord tools, a rig workbench, and session capture. The studio in your pocket.",
     href: APP_URL,
     external: true,
@@ -348,12 +345,12 @@ export default function HomePage() {
                 }}
               >
                 <strong style={{ color: "var(--color-text)", fontWeight: 600 }}>Jason Colapietro</strong> is the
-                founder and CEO of Suede Labs and a published author. He built
+                founder and CEO of Suede Labs and a four-time published author. He built
                 the creator-ownership layer for the AI media era: proof of
                 creation, programmable IP, on-chain royalty routing, and
                 agent-accessible licensing on Base blockchain. Patent pending
                 USPTO&nbsp;63/947,120. Also by Jason:{" "}
-                <a href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener" className="link">The Guitar Without a Number</a>,{" "}
+                <a href="https://www.amazon.com/author/johnnysuede" target="_blank" rel="noopener" className="link">The Guitar Without a Number</a>,{" "}
                 <a href="https://www.amazon.com/dp/B0GD5FX6N6" target="_blank" rel="noopener" className="link">The Human Authenticity Layer</a>,{" "}
                 <a href="https://www.amazon.com/dp/B0GMB2VLXQ" target="_blank" rel="noopener" className="link">Proof as Infrastructure</a>, and{" "}
                 <a href="https://www.amazon.com/dp/B0GRG8LGQQ" target="_blank" rel="noopener" className="link">Stake Your Claim</a> — all on Amazon.

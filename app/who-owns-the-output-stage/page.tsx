@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-
-const FOUNDER_URL = "https://suedeai.ai/founder";
-const SUEDE_URL = "https://suedeai.ai";
-const COMMUNITY_URL = "https://suede.social";
-const SIGNAL_CHAIN_URL = "https://guitar.solutions";
-const GUITAR_WITHOUT_A_NUMBER_URL = "https://www.amazon.com/dp/B0GD5FX6N6";
-const HUMAN_AUTHENTICITY_LAYER_URL = "https://www.amazon.com/dp/B0GMBBWHMQ";
-const STAKE_YOUR_CLAIM_URL = "https://www.amazon.com/dp/B0GRG8LGQQ";
-const PROOF_AS_INFRASTRUCTURE_URL = "https://www.amazon.com/dp/B0GMB2VLXQ";
+import {
+  FOUNDER_URL,
+  SUEDE_URL,
+  COMMUNITY_URL,
+  SIGNAL_CHAIN_URL,
+  GUITAR_WITHOUT_A_NUMBER_URL,
+  HUMAN_AUTHENTICITY_LAYER_URL,
+  STAKE_YOUR_CLAIM_URL,
+  PROOF_AS_INFRASTRUCTURE_URL,
+} from "../lib/site";
 
 const TITLE = "Who Owns the Output Stage";
 const DESCRIPTION =
