@@ -184,7 +184,7 @@ export default function ReadsPage() {
           About the author
         </p>
         <p style={{ color: "var(--color-text-muted)", fontSize: "var(--text-sm)", lineHeight: 1.65, maxWidth: "64ch", margin: "0 0 var(--space-4)" }}>
-          <strong style={{ color: "var(--color-text)" }}>Jason Colapietro</strong> (Johnny Suede) is the founder and CEO of Suede Labs AI and a published author. He built the creator-ownership layer for the AI media era: proof of creation, programmable IP, on-chain royalty routing, and agent-accessible licensing. Patent pending USPTO&nbsp;63/947,120.
+          <strong style={{ color: "var(--color-text)" }}>Jason Colapietro</strong> (Johnny Suede) is the founder and CEO of Suede Labs AI and a four-time published author. He built the creator-ownership layer for the AI media era: proof of creation, programmable IP, on-chain royalty routing, and agent-accessible licensing. Patent pending USPTO&nbsp;63/947,120.
         </p>
         <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "var(--space-2)", fontSize: "var(--text-sm)", color: "var(--color-text-muted)" }}>
           <li><a className="link" href="https://guitar.solutions" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>The Signal Chain</a> &mdash; The complete history of electric guitar tone. Free at guitar.solutions.</li>

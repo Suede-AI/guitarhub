@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { COMMUNITY_URL, TOOLS_URL, FOUNDER_URL, SIGNAL_CHAIN_URL as BOOK_URL } from "./lib/site";
 
 export const metadata: Metadata = {
   title: "GuitarHub — Real Rigs, Real Gear, Real Talk",
@@ -8,11 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://guitarhub.org" },
 };
 
-const COMMUNITY_URL = "https://suede.social";
-const TOOLS_URL = "https://guitarchords.info";
 const APP_URL = "https://apps.apple.com/us/app/suede-guitar-tuner-studio/id6767552764";
-const FOUNDER_URL = "https://suedeai.ai/founder";
-const BOOK_URL = "https://guitar.solutions";
 
 const SPOKES = [
   {
@@ -348,7 +345,7 @@ export default function HomePage() {
                 }}
               >
                 <strong style={{ color: "var(--color-text)", fontWeight: 600 }}>Jason Colapietro</strong> is the
-                founder and CEO of Suede Labs and a published author. He built
+                founder and CEO of Suede Labs and a four-time published author. He built
                 the creator-ownership layer for the AI media era: proof of
                 creation, programmable IP, on-chain royalty routing, and
                 agent-accessible licensing on Base blockchain. Patent pending

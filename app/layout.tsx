@@ -1,12 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import Link from "next/link";
+import { COMMUNITY_URL, TOOLS_URL, SUEDE_URL, FOUNDER_URL } from "./lib/site";
 
 const SITE_URL = "https://guitarhub.org";
-const COMMUNITY_URL = "https://suede.social";
-const TOOLS_URL = "https://guitarchords.info";
-const SUEDE_URL = "https://suedeai.ai";
-const FOUNDER_URL = "https://suedeai.ai/founder";
 const SUEDE_X_URL = "https://x.com/AISUEDE";
 const FOUNDER_X_URL = "https://x.com/johnnysuede";
 
