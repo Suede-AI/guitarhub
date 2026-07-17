@@ -1,5 +1,13 @@
 # GuitarHub
 
+> **⚠️ Sunset (2026-07-16).** The guitarhub.org domain now serves
+> [Suede Social](https://suede.social) via Suede-AI-App host routing, and the
+> seven rights/gear explainers that lived here have been ported to
+> [Strumly guides](https://strumly.suedeai.ai/guides), with host-level 301s
+> preserving every old URL. Do not add content to this repo — write guides in
+> `Suede-AI/strumly` (content/guides/) instead. Kept for history; safe to
+> archive on GitHub.
+
 The open guitar hub: rig rundowns, gear and rights explainers, and a directory
 to free guitar tools. The public front door to **Suede Social**, the guitar
 community grounded in real rigs. A Suede Labs project.
